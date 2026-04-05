@@ -883,3 +883,6 @@ xpol/setup-lua:
 zizmorcore/zizmor-action:
   71321a20a9ded102f6e9ce5718a2fcec2c4f70d8:
     tag: v0.5.2
+step-security/harden-runner:
+  fe104658747b27e96e4f7e80cd0a94068e53901d:
+    tag: v2.16.1
